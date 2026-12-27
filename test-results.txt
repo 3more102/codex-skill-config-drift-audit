@@ -1,0 +1,48 @@
+test_array_leading_zero (test_audit.Audit.test_array_leading_zero) ... ok
+test_array_override (test_audit.Audit.test_array_override) ... ok
+test_array_positional (test_audit.Audit.test_array_positional) ... ok
+test_bad_escape (test_audit.Audit.test_bad_escape) ... ok
+test_bad_override_shape (test_audit.Audit.test_bad_override_shape) ... ok
+test_bad_override_type (test_audit.Audit.test_bad_override_type) ... ok
+test_bad_surrogate (test_audit.Audit.test_bad_surrogate) ... ok
+test_container_override (test_audit.Audit.test_container_override) ... ok
+test_decimal_equal (test_audit.Audit.test_decimal_equal) ... ok
+test_decimal_exponent_bound (test_audit.Audit.test_decimal_exponent_bound) ... ok
+test_decimal_precision (test_audit.Audit.test_decimal_precision) ... ok
+test_depth (test_audit.Audit.test_depth) ... ok
+test_dot (test_audit.Audit.test_dot) ... ok
+test_dotdot (test_audit.Audit.test_dotdot) ... ok
+test_duplicate_json_key (test_audit.Audit.test_duplicate_json_key) ... ok
+test_duplicate_override (test_audit.Audit.test_duplicate_override) ... ok
+test_empty_segment (test_audit.Audit.test_empty_segment) ... ok
+test_equal (test_audit.Audit.test_equal) ... ok
+test_escaped_pointer (test_audit.Audit.test_escaped_pointer) ... ok
+test_false_not_integer (test_audit.Audit.test_false_not_integer) ... ok
+test_huge_integer_bound (test_audit.Audit.test_huge_integer_bound) ... ok
+test_int_not_decimal (test_audit.Audit.test_int_not_decimal) ... ok
+test_invalid_json (test_audit.Audit.test_invalid_json) ... ok
+test_key_limit (test_audit.Audit.test_key_limit) ... ok
+test_missing (test_audit.Audit.test_missing) ... ok
+test_missing_declaration (test_audit.Audit.test_missing_declaration) ... ok
+test_nested_change_no_values (test_audit.Audit.test_nested_change_no_values) ... ok
+test_nonfinite_inf (test_audit.Audit.test_nonfinite_inf) ... ok
+test_nonfinite_nan (test_audit.Audit.test_nonfinite_nan) ... ok
+test_object_numeric_key_exact (test_audit.Audit.test_object_numeric_key_exact) ... ok
+test_order (test_audit.Audit.test_order) ... ok
+test_override (test_audit.Audit.test_override) ... ok
+test_override_exact (test_audit.Audit.test_override_exact) ... ok
+test_override_missing (test_audit.Audit.test_override_missing) ... ok
+test_override_scalar_traversal (test_audit.Audit.test_override_scalar_traversal) ... ok
+test_override_type_drift (test_audit.Audit.test_override_type_drift) ... ok
+test_override_unused (test_audit.Audit.test_override_unused) ... ok
+test_oversize (test_audit.Audit.test_oversize) ... ok
+test_root_not_object (test_audit.Audit.test_root_not_object) ... ok
+test_root_override (test_audit.Audit.test_root_override) ... ok
+test_sample (test_audit.Audit.test_sample) ... ok
+test_unexpected (test_audit.Audit.test_unexpected) ... ok
+test_unresolved_override (test_audit.Audit.test_unresolved_override) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 39.866s
+
+OK

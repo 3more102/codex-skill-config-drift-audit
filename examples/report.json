@@ -1,0 +1,53 @@
+{
+  "classification": "drift",
+  "counts": {
+    "changed": 1,
+    "intentional_override": 1,
+    "missing": 1,
+    "type_drift": 1,
+    "unexpected": 2,
+    "unused_override": 1
+  },
+  "differences": {
+    "changed": [
+      {
+        "path": "/service/mode",
+        "type": "string"
+      }
+    ],
+    "intentional_override": [
+      {
+        "path": "/service/port",
+        "type": "integer"
+      }
+    ],
+    "missing": [
+      {
+        "expected_type": "boolean",
+        "path": "/service/retired"
+      }
+    ],
+    "type_drift": [
+      {
+        "actual_type": "integer",
+        "expected_type": "boolean",
+        "path": "/service/enabled"
+      }
+    ],
+    "unexpected": [
+      {
+        "actual_type": "integer",
+        "path": "/limits/2"
+      },
+      {
+        "actual_type": "null",
+        "path": "/service/extra"
+      }
+    ],
+    "unused_override": [
+      {
+        "path": "/label"
+      }
+    ]
+  }
+}
